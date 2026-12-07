@@ -61,6 +61,8 @@ schema_data = {
     "address": {"@type": "PostalAddress", "addressLocality": "Lake Butler", "addressRegion": "FL", "addressCountry": "US"},
     "knowsAbout": PROFILE["abilities"],
     "sameAs": [
+        "https://soundcloud.com/dr-kamali1960",
+        "https://payhip.com/geneticscience",
         f"https://github.com/{PROFILE['github_user']}",
         *[f"https://github.com/{PROFILE['github_user']}/{p['repo']}" for p in PROFILE["projects"]],
     ],
@@ -112,6 +114,17 @@ html = f"""<!DOCTYPE html>
     <ul>
 {skills_html}
     </ul>
+  </section>
+
+  <section>
+    <h2>Publications &amp; Digital Bookstore</h2>
+    <div class="card">
+      <h3><a href="https://payhip.com/geneticscience" target="_blank">Genetic Science Ebook Store (Payhip)</a></h3>
+      <p>Illustrated computational genetics, molecular biology, and evolutionary science publications by Dr. Alireza Kamali Dehkordi.</p>
+    <div class="card">
+      <h3><a href="https://soundcloud.com/dr-kamali1960" target="_blank">SoundCloud Audio &amp; Music Profile (@dr-kamali1960)</a></h3>
+      <p>Original audio recordings, lectures, and music productions by Dr. Alireza Kamali Dehkordi.</p>
+    </div>
   </section>
 
   <section>
