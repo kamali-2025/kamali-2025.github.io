@@ -10,40 +10,64 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Dr. Alireza Kamali Dehkordi",
-  "alternateName": [
-    "Alireza Kamali",
-    "\u062f\u06a9\u062a\u0631 \u0639\u0644\u06cc\u0631\u0636\u0627 \u06a9\u0645\u0627\u0644\u06cc \u062f\u0647\u06a9\u0631\u062f\u06cc"
-  ],
-  "jobTitle": "Cybersecurity Analyst, Computational Biologist & Python Developer",
-  "description": "Python software developer, CompTIA Security+ (SY0-701) practitioner, and computational genetics researcher building SOC threat-detection tools, real-time multilingual voice translators, and 3D molecular evolution simulations.",
-  "url": "https://kamali-2025.github.io",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Lake Butler",
-    "addressRegion": "FL",
-    "addressCountry": "US"
-  },
-  "knowsAbout": [
-    "Python Software Engineering",
-    "Cybersecurity & SOC Log Analysis (CompTIA Security+ SY0-701)",
-    "Endpoint Threat Detection & Antivirus Architecture",
-    "Molecular Immunology & Immunochemistry",
-    "Monoclonal & Recombinant Antibody Engineering",
-    "Computational Genetics & 3D Protein Folding Simulation",
-    "Multilingual Speech Recognition & NLP Translation Systems",
-    "Flask Web Applications & HTTPS Security",
-    "Orbital Mechanics & Scientific Data Visualization"
-  ],
-  "sameAs": [
-    "https://soundcloud.com/dr-kamali1960",
-    "https://payhip.com/geneticscience",
-    "https://github.com/kamali-2025",
-    "https://github.com/kamali-2025/kamali-voice-translator",
-    "https://github.com/kamali-2025/kamali-protein-evolution",
-    "https://github.com/kamali-2025/kamali-antivirus-guard",
-    "https://github.com/kamali-2025/kamali-satellite-orbit"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://kamali-2025.github.io/#person",
+      "name": "Dr. Alireza Kamali Dehkordi",
+      "alternateName": [
+        "Alireza Kamali",
+        "دکتر علیرضا کمالی دهکردی"
+      ],
+      "jobTitle": "Cybersecurity Analyst, Computational Biologist & Python Developer",
+      "description": "Python software developer, CompTIA Security+ (SY0-701) practitioner, and computational genetics researcher building SOC threat-detection tools, real-time multilingual voice translators, and 3D molecular evolution simulations.",
+      "url": "https://kamali-2025.github.io/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lake Butler",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      },
+      "knowsAbout": [
+        "Python Software Engineering",
+        "Cybersecurity & SOC Log Analysis (CompTIA Security+ SY0-701)",
+        "Endpoint Threat Detection & Antivirus Architecture",
+        "Molecular Immunology & Immunochemistry",
+        "Monoclonal & Recombinant Antibody Engineering",
+        "Computational Genetics & 3D Protein Folding Simulation",
+        "Multilingual Speech Recognition & NLP Translation Systems",
+        "Flask Web Applications & HTTPS Security",
+        "Orbital Mechanics & Scientific Data Visualization"
+      ],
+      "sameAs": [
+        "https://soundcloud.com/dr-kamali1960",
+        "https://payhip.com/geneticscience",
+        "https://github.com/kamali-2025",
+        "https://github.com/kamali-2025/kamali-voice-translator",
+        "https://github.com/kamali-2025/kamali-protein-evolution",
+        "https://github.com/kamali-2025/kamali-antivirus-guard",
+        "https://github.com/kamali-2025/kamali-satellite-orbit"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://kamali-2025.github.io/#video-1",
+      "name": "Pond & Fresh Water Bacteria",
+      "description": "Microbiology short science clip observing pond and freshwater bacteria by Dr. Alireza Kamali Dehkordi.",
+      "thumbnailUrl": [
+        "https://img.youtube.com/vi/KNwzqiiSH9s/maxresdefault.jpg"
+      ],
+      "uploadDate": "2026-12-07T00:00:00+00:00",
+      "duration": "PT1M",
+      "embedUrl": "https://www.youtube.com/embed/KNwzqiiSH9s",
+      "contentUrl": "https://www.youtube.com/watch?v=KNwzqiiSH9s",
+      "inLanguage": [
+        "en"
+      ],
+      "author": {
+        "@id": "https://kamali-2025.github.io/#person"
+      }
+    }
   ]
 }
   </script>
@@ -55,6 +79,10 @@
     ul { columns: 2; gap: 1.5rem; padding-left: 1.2rem; }
     .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1rem; }
     .card h3 { margin: 0 0 0.4rem 0; }
+    .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
+    .video-card { margin-bottom: 0; }
+    .video-wrapper { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; margin-bottom: 0.8rem; background: #010409; }
+    .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
     a { color: #58a6ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
   </style>
@@ -64,7 +92,7 @@
     <h1>Dr. Alireza Kamali Dehkordi</h1>
     <p class="subtitle">Cybersecurity Analyst, Computational Biologist & Python Developer • Lake Butler, Florida, USA</p>
     <p>Python software developer, CompTIA Security+ (SY0-701) practitioner, and computational genetics researcher building SOC threat-detection tools, real-time multilingual voice translators, and 3D molecular evolution simulations.</p>
-    <p><a href="https://github.com/kamali-2025" target="_blank">GitHub Profile (@kamali-2025)</a></p>
+    <p><a href="https://github.com/kamali-2025" target="_blank" rel="noopener">GitHub Profile (@kamali-2025)</a></p>
   </header>
 
   <section dir="rtl" lang="fa" style="background:#161b22; border:1px solid #30363d; border-radius:10px; padding:1.2rem 1.4rem; margin-top:2rem; text-align:right; font-family:Tahoma, Vazirmatn, sans-serif; line-height:1.9;">
@@ -88,13 +116,34 @@
     </ul>
   </section>
 
+  <section id="science-videos">
+    <h2>Science &amp; Microbiology Videos</h2>
+    <div class="video-grid">
+      <article class="card video-card">
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/KNwzqiiSH9s"
+            title="Pond & Fresh Water Bacteria"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3><a href="https://www.youtube.com/watch?v=KNwzqiiSH9s" target="_blank" rel="noopener">Pond & Fresh Water Bacteria</a></h3>
+        <p>Microbiology short science clip observing pond and freshwater bacteria by Dr. Alireza Kamali Dehkordi.</p>
+      </article>
+    </div>
+  </section>
+
   <section>
     <h2>Publications &amp; Digital Bookstore</h2>
     <div class="card">
-      <h3><a href="https://payhip.com/geneticscience" target="_blank">Genetic Science Ebook Store (Payhip)</a></h3>
+      <h3><a href="https://payhip.com/geneticscience" target="_blank" rel="noopener">Genetic Science Ebook Store (Payhip)</a></h3>
       <p>Illustrated computational genetics, molecular biology, and evolutionary science publications by Dr. Alireza Kamali Dehkordi.</p>
+    </div>
     <div class="card">
-      <h3><a href="https://soundcloud.com/dr-kamali1960" target="_blank">SoundCloud Audio &amp; Music Profile (@dr-kamali1960)</a></h3>
+      <h3><a href="https://soundcloud.com/dr-kamali1960" target="_blank" rel="noopener">SoundCloud Audio &amp; Music Profile (@dr-kamali1960)</a></h3>
       <p>Original audio recordings, lectures, and music productions by Dr. Alireza Kamali Dehkordi.</p>
     </div>
   </section>
@@ -102,19 +151,19 @@
   <section>
     <h2>Featured Open-Source Python Projects</h2>
       <div class="card">
-        <h3><a href="https://github.com/kamali-2025/kamali-voice-translator" target="_blank">Kamali Two-Way Voice Translator</a></h3>
+        <h3><a href="https://github.com/kamali-2025/kamali-voice-translator" target="_blank" rel="noopener">Kamali Two-Way Voice Translator</a></h3>
         <p>Real-time bidirectional voice & text translator supporting Farsi, English, German, and Spanish on Windows and iOS.</p>
       </div>
       <div class="card">
-        <h3><a href="https://github.com/kamali-2025/kamali-protein-evolution" target="_blank">Bio-Evolution Studio (3D Protein Folding)</a></h3>
+        <h3><a href="https://github.com/kamali-2025/kamali-protein-evolution" target="_blank" rel="noopener">Bio-Evolution Studio (3D Protein Folding)</a></h3>
         <p>Computational genetics suite modeling DNA unzipping, mRNA transcription, 3D enzyme active-site evolution, and speciation.</p>
       </div>
       <div class="card">
-        <h3><a href="https://github.com/kamali-2025/kamali-antivirus-guard" target="_blank">Kamali Antivirus Guard (Cyber-SOC Console)</a></h3>
+        <h3><a href="https://github.com/kamali-2025/kamali-antivirus-guard" target="_blank" rel="noopener">Kamali Antivirus Guard (Cyber-SOC Console)</a></h3>
         <p>Endpoint security monitor, heuristic scanner, and incident response dashboard built in Python.</p>
       </div>
       <div class="card">
-        <h3><a href="https://github.com/kamali-2025/kamali-satellite-orbit" target="_blank">Satellite Orbit Simulator</a></h3>
+        <h3><a href="https://github.com/kamali-2025/kamali-satellite-orbit" target="_blank" rel="noopener">Satellite Orbit Simulator</a></h3>
         <p>Physics-driven orbital mechanics trajectory and telemetry visualization engine.</p>
       </div>
   </section>
